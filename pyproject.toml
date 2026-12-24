@@ -7,4 +7,4 @@ dependencies = [
     "flet",
 ]
 [tool.flet.icons]
-android = "assets/icon1.png"
+android = "assets/icon.jpg"
