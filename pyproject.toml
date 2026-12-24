@@ -1,5 +1,5 @@
 [project]
-name = "debt2026_12_08_24"
+name = "debt2"
 version = "1.0.3"
 description = "My Flet App"
 requires-python = ">=3.12"
