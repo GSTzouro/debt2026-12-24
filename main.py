@@ -1,4 +1,3 @@
-
 from flet import *
 import sqlite3
 import hashlib
